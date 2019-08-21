@@ -10,14 +10,12 @@
 &emsp;&emsp; **4) 应用省流量升级：** 输出应用宝已有的增量更新能力，为所有在应用宝已上架的APP提供省流量更新服务。
 
 ## 目录
-### 1.&nbsp;[使用前须知](https://git.oa.com/MobileAssistFEP/doc/wikis/1.%E4%BD%BF%E7%94%A8%E5%89%8D%E9%A1%BB%E7%9F%A5/)
-### 2.&nbsp;[接入说明](https://git.oa.com/MobileAssistFEP/doc/wikis/2.%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E/)
-### 3.&nbsp;[下载SDK使用说明](https://git.oa.com/MobileAssistFEP/doc/wikis/3.%E4%B8%8B%E8%BD%BDSDK%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E/)
-### 4.&nbsp;[洗包监控SDK使用说明](https://git.oa.com/MobileAssistFEP/doc/wikis/4.%E6%B4%97%E5%8C%85%E7%9B%91%E6%8E%A7SDK%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E/)
-### 5.&nbsp;[外call SDK使用说明](https://git.oa.com/MobileAssistFEP/doc/wikis/5.%E5%A4%96Call_SDK%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E/)
-### 6.&nbsp;[省流量更新SDK使用说明](https://git.oa.com/MobileAssistFEP/doc/wikis/6.%E7%9C%81%E6%B5%81%E9%87%8F%E6%9B%B4%E6%96%B0SDK%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E/)
-### 7.&nbsp;[常见问题说明](https://git.oa.com/MobileAssistFEP/doc/wikis/7.%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%AF%B4%E6%98%8E/)
-### 8.&nbsp;[常见接入异常解决方案](https://git.oa.com/MobileAssistFEP/doc/wikis/8.%E5%B8%B8%E8%A7%81%E6%8E%A5%E5%85%A5%E5%BC%82%E5%B8%B8%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88/)
+### 1.&nbsp;[使用前须知](https://github.com/GrouthDownload/TDownloadSDK/wiki/%E4%BD%BF%E7%94%A8%E5%89%8D%E9%A1%BB%E7%9F%A5)
+### 2.&nbsp;[接入说明](https://github.com/GrouthDownload/TDownloadSDK/wiki/%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
+### 3.&nbsp;[下载SDK使用说明](https://github.com/GrouthDownload/TDownloadSDK/wiki/%E4%B8%8B%E8%BD%BDSDK%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+### 6.&nbsp;[省流量更新SDK使用说明](https://github.com/GrouthDownload/TDownloadSDK/wiki/%E7%9C%81%E6%B5%81%E6%9B%B4%E6%96%B0SDK%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+### 7.&nbsp;[常见问题说明](https://github.com/GrouthDownload/TDownloadSDK/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%AF%B4%E6%98%8E)
+### 8.&nbsp;[常见接入异常解决方案](https://github.com/GrouthDownload/TDownloadSDK/wiki/%E5%B8%B8%E8%A7%81%E6%8E%A5%E5%85%A5%E5%BC%82%E5%B8%B8%E8%A7%A3%E5%86%B3)
 ### &nbsp;[附件](https://git.oa.com/MobileAssistFEP/doc/wikis/%E9%99%84%E4%BB%B6/)
 
 ## 接入案例
