@@ -17,6 +17,7 @@
 ### &nbsp;[附件](https://git.oa.com/MobileAssistFEP/doc/wikis/%E9%99%84%E4%BB%B6/)
 
 ## 接入案例
-&emsp;&emsp; **1) 下载：手Q、微视、腾讯视频、应用宝
-&emsp;&emsp; **2) 省流更新：腾讯视频、乱世王者、阴阳师
+&emsp;&emsp; 下载：手Q、微视、腾讯视频、应用宝
+
+&emsp;&emsp; 省流更新：腾讯视频、乱世王者、阴阳师
 
