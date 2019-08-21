@@ -1,6 +1,6 @@
 &emsp;&emsp;腾讯下载SDK基于halley下载器进行接口封装，提供基础的下载接口、下载任务持久化以及下载日志上报等服务。
 &emsp;&emsp;下载SDK的使用分为三个步骤，分别为初始化、接口使用和注销。各模块执行时机，建议如下：
-![image.png](/uploads/466A3C7A5E5F453A82420065EE5E0A43/image.png)
+![image.png](https://github.com/GrouthDownload/TDownloadSDK/blob/master/download.png?raw=true)
 
 
 # 下载SDK接入
@@ -114,7 +114,7 @@ protected void onDestroy() {
 ## I.共享下载概念
 当两个或者多个App同时接入该SDK时，可以通过共享下载任务的临时文件实现同一任务在不同时刻被不同的App触发继续下载，以此提高下载任务的完成率。整个下载过程是不同App之间接力完成下载，因此被称为接力下载能力或共享下载能力。
 整个过程示意图如下：
-![共享下载示意图](/uploads/E05518F0C250498498756565FD8430E1/image.png)
+![共享下载示意图](https://github.com/GrouthDownload/TDownloadSDK/blob/master/share_download.png?raw=true)
 
 ## II.共享下载相关接口使用
 为了支持共享下载能力，SDK接口`IDownloader`内新增以下两个接口：
