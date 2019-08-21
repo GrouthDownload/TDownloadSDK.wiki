@@ -215,7 +215,7 @@ if (ret == DownloadConst.ALREADY_SUCC_ERROR) {
 |via|业务VIA，标识来源|
 
 # 6&emsp;省流量更新SDK交互补充
-![image.png](/uploads/F40280440CF24CDB9E6DE006A96F6F80/image.png)
+![image.png](https://github.com/GrouthDownload/TDownloadSDK/blob/master/self_update.png?raw=true)
 
 ## 6.1&emsp;判断应用宝是否安装，显示不同界面
 ```java
