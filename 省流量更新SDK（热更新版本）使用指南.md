@@ -8,7 +8,7 @@
 ![签名截取](pics/sig.png)
 - 将包名以及签名信息通过邮件发送 nicknie@tencent.com 和 darrenlin@tencent.com ，后续会通过邮件的方式告知appKey和appSecret信息。邮件主题注明：产品名 + 省流量更新SDK appKey/appSecret申请
 ## 1.2SDK组件说明
-热更新版本的省流量更新SDK接口能力均打包在aar文件内。主要包括：腾讯下载、跳应用宝下载和省流量更新，三个模块（前二个模块主要用于支持实现省流量更新能力）。
+热更新版本的省流量更新SDK接口能力均打包在aar文件内。主要包括：腾讯下载、跳应用宝下载和省流量更新，三个模块（前二个模块主要用于支持实现省流量更新能力）。  
 SDK下载链接：  
 [r_1.0.1]()
 # 2.腾讯下载SDK（热更新版本）使用说明
@@ -49,7 +49,7 @@ public class DemoApp extends Application {
 }
 ```
 该部分主要是填写SDK相关的常量参数，包括appkey和appSecret等。  
-**II.初始化**
+**II.初始化**  
 初始化参数准备好之后，通过`BasicServiceSDK#init`接口完成初始化，初始化回调会通过`BasicServiceSDK.InitListener`异步通知给调用方：
 ```java
     final long t1 = System.currentTimeMillis();
