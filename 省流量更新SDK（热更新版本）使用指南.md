@@ -73,4 +73,4 @@ public class DemoApp extends Application {
     });
 ```
 ## 2.2 省流量更新SDK功能模块使用
-与非热更新版本一致，详细文档参考[这里](https://github.com/GrouthDownload/TDownloadSDK/wiki/%E7%9C%81%E6%B5%81%E6%9B%B4%E6%96%B0SDK%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)（虽然2.1中对sdk进行初始化，但并没有初始化各功能模块，因此各功能模块**还需单独初始化**）
+与非热更新版本一致，详细文档参考[这里](https://github.com/GrouthDownload/TDownloadSDK/wiki/%E7%9C%81%E6%B5%81%E6%9B%B4%E6%96%B0SDK%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)（虽然2.1中对sdk进行初始化，但并没有初始化热更新功能模块，因此热更新功能模块**还需单独初始化**）
